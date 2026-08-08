@@ -1,0 +1,10 @@
+
+{
+  "profiles": {
+    "IIS Express": { ... },
+    "FileStorageApp": {
+      "commandName": "Project",
+      "dotnetRunMessages": true
+    }
+  }
+}

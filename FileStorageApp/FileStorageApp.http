@@ -1,0 +1,6 @@
+@FileStorageApp_HostAddress = http://localhost:5100
+
+GET {{FileStorageApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
